@@ -23,7 +23,7 @@ function FormInput<T extends FieldValues>({
   error,
   required,
   description,
-  defaultValue,
+  defaultValue = undefined,
   ...props
 }: InputProps<T>) {
   return (
